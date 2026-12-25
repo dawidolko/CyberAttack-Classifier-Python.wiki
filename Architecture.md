@@ -45,3 +45,5 @@ flowchart LR
 ```
 
 The dashboard does not train anything. It reads the files in `results/` and shows a warning in a tab when they are missing.
+
+![Pipeline diagram: Kaggle download, exploratory analysis, preprocessing, an 80/20 stratified split, training of Random Forest with Gradient Boosting and k-NN comparison models, evaluation, and artifact export to the Streamlit dashboard](https://raw.githubusercontent.com/dawidolko/CyberAttack-Classifier-Python/main/docs/diagrams/pipeline.svg)
